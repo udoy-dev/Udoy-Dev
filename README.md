@@ -2,7 +2,7 @@
 
 # I'm Udoy Das
 
-**Mobile App Developer | Flutter & Native Android (Java & XML)**
+**Android and IOS App Developer | Flutter & Native Android (Java & XML)**
 
 </div>
 
