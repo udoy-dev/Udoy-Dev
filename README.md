@@ -13,13 +13,10 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Mobile+Application+Developer;Flutter+%26+Native+Android+Developer;Backend+API+Developer;Building+Apps+%26+Solving+Problems" alt="Typing SVG" />
 
 <p>
-  <a href="https://udoydas.xyz">
-    <img src="https://img.shields.io/badge/Website-udoydas.xyz-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
-  </a>
   <a href="https://github.com/udoy-dev">
     <img src="https://img.shields.io/badge/GitHub-Udoy--Dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://udoy-dev.github.io/github.io/">
+  <a href="https://udoy-dev.github.io/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
