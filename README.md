@@ -16,7 +16,7 @@
 
 As a Mobile App & Backend Developer, I specialize in building responsive, high-performance mobile applications and reliable backend APIs. I combine practical mobile engineering with strong problem-solving and clean code architecture across client and server layers.
 
-* **Currently:** Building cross-platform apps with **Flutter** and native Android apps using **Java & XML** (including projects like **English Bridge**).
+* **Currently:** Building cross-platform apps with **Flutter** and native Android apps using **Java & XML.
 * **Backend & APIs:** Designing and developing **REST APIs** and backend services using **FastAPI** and **PHP**.
 * **Automation & Web:** Writing **web scripts** and **automation** workflows to streamline tasks and improve efficiency.
 
